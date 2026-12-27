@@ -1,0 +1,116 @@
+{
+  "total": 10,
+  "failed": 0,
+  "results": [
+    {
+      "name": "survived 56s of autonomous play",
+      "pass": true,
+      "detail": "state=playing elapsed=57.2s"
+    },
+    {
+      "name": "reached 10+ combo and triggered Wake",
+      "pass": true,
+      "detail": "wakes=5 maxCombo=52"
+    },
+    {
+      "name": "tide advanced past Tide I",
+      "pass": true,
+      "detail": "潮汐 IV @ 57.2s"
+    },
+    {
+      "name": "prism motes spawn",
+      "pass": true,
+      "detail": "spawns=3 collected=3"
+    },
+    {
+      "name": "score grew substantially",
+      "pass": true,
+      "detail": "score=2335 collected=52"
+    },
+    {
+      "name": "wake screenshot captured",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tide screenshot captured",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "prism screenshot captured",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cool-phase screenshot captured",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no JS errors during long run",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "events": [
+    {
+      "t": "11.9",
+      "type": "prism-on-screen"
+    },
+    {
+      "t": "12.4",
+      "type": "wake",
+      "combo": 10
+    },
+    {
+      "t": "16.8",
+      "type": "tide",
+      "tide": "潮汐 II"
+    },
+    {
+      "t": "22.3",
+      "type": "wake",
+      "combo": 20
+    },
+    {
+      "t": "30.9",
+      "type": "wake",
+      "combo": 30
+    },
+    {
+      "t": "34.8",
+      "type": "tide",
+      "tide": "潮汐 III"
+    },
+    {
+      "t": "41.1",
+      "type": "wake",
+      "combo": 40
+    },
+    {
+      "t": "51.6",
+      "type": "wake",
+      "combo": 50
+    },
+    {
+      "t": "52.9",
+      "type": "tide",
+      "tide": "潮汐 IV"
+    }
+  ],
+  "end": {
+    "state": "playing",
+    "score": 2335,
+    "elapsed": 57.21920000000121,
+    "tide": "潮汐 IV",
+    "stats": {
+      "collected": 52,
+      "wakes": 5,
+      "prismSpawns": 3,
+      "prismCollected": 3,
+      "hits": 0,
+      "maxCombo": 52
+    }
+  }
+}

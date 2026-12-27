@@ -1,0 +1,4 @@
+node_modules/
+.playtest/node_modules/
+.playtest/.npm-cache/
+*.log

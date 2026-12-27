@@ -1,0 +1,407 @@
+{
+  "when": "2026-12-27T08:42:11.480Z",
+  "total": 80,
+  "failed": 0,
+  "results": [
+    {
+      "name": "menu state at load",
+      "pass": true,
+      "detail": "menu"
+    },
+    {
+      "name": "score starts at 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no external requests",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "start button visible in 1280x720",
+      "pass": true,
+      "detail": "{\"btnBottom\":603,\"vh\":720,\"scrollH\":720,\"clientH\":720}"
+    },
+    {
+      "name": "viewport meta allows pinch zoom (no maximum-scale / user-scalable)",
+      "pass": true,
+      "detail": "width=device-width, initial-scale=1, viewport-fit=cover"
+    },
+    {
+      "name": "HUD and phase button are inert + hidden in menu",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Tab lands on the visible start button only",
+      "pass": true,
+      "detail": "start-btn"
+    },
+    {
+      "name": "hidden HUD buttons reject programmatic focus in menu",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "click start enters playing",
+      "pass": true,
+      "detail": "playing"
+    },
+    {
+      "name": "start screen hidden",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "HUD + phase button interactive while playing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "audio context running after start",
+      "pass": true,
+      "detail": "running"
+    },
+    {
+      "name": "idle collect gives first score",
+      "pass": true,
+      "detail": "score=10 combo=1"
+    },
+    {
+      "name": "DOM score matches state",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "name": "best follows score",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "best persisted to localStorage",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "name": "ArrowRight moves player right",
+      "pass": true,
+      "detail": "640 -> 826"
+    },
+    {
+      "name": "S key moves player down",
+      "pass": true,
+      "detail": "360 -> 488"
+    },
+    {
+      "name": "Space toggles to cool phase",
+      "pass": true,
+      "detail": "phase=1"
+    },
+    {
+      "name": "DOM reflects cool phase",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Space toggles back to warm phase",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mouse steering active before pause",
+      "pass": true,
+      "detail": "true"
+    },
+    {
+      "name": "P pauses",
+      "pass": true,
+      "detail": "paused"
+    },
+    {
+      "name": "HUD inert while paused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pause clears stale pointer steering",
+      "pass": true,
+      "detail": "false"
+    },
+    {
+      "name": "pause moves focus to resume button",
+      "pass": true,
+      "detail": "resume-btn"
+    },
+    {
+      "name": "game time frozen while paused",
+      "pass": true,
+      "detail": "3.14 vs 3.14"
+    },
+    {
+      "name": "Space resumes when resume button is focused",
+      "pass": true,
+      "detail": "playing"
+    },
+    {
+      "name": "audio resumed after resume",
+      "pass": true,
+      "detail": "running"
+    },
+    {
+      "name": "P resumes",
+      "pass": true,
+      "detail": "playing"
+    },
+    {
+      "name": "pause button pauses",
+      "pass": true,
+      "detail": "paused"
+    },
+    {
+      "name": "resume button resumes",
+      "pass": true,
+      "detail": "playing"
+    },
+    {
+      "name": "mute button mutes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mute click does not toggle phase",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mute persisted",
+      "pass": true,
+      "detail": "true"
+    },
+    {
+      "name": "mute button unmutes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mouse steering collects more motes",
+      "pass": true,
+      "detail": "score=40"
+    },
+    {
+      "name": "combo increments on collects",
+      "pass": true,
+      "detail": "maxCombo=4"
+    },
+    {
+      "name": "best updated live",
+      "pass": true,
+      "detail": "best=40"
+    },
+    {
+      "name": "game still alive after collect run",
+      "pass": true,
+      "detail": "playing"
+    },
+    {
+      "name": "chasing mismatched motes ends the run",
+      "pass": true,
+      "detail": "state=gameover lives=0 after 5394ms"
+    },
+    {
+      "name": "gameover screen visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "final score shown",
+      "pass": true,
+      "detail": "50"
+    },
+    {
+      "name": "final best shown",
+      "pass": true,
+      "detail": "50"
+    },
+    {
+      "name": "new best badge shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "retry restarts the game",
+      "pass": true,
+      "detail": "{\"state\":\"playing\",\"score\":0,\"lives\":3}"
+    },
+    {
+      "name": "retry keeps best score",
+      "pass": true,
+      "detail": "best=50"
+    },
+    {
+      "name": "gameover screen hidden after retry",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "idle first collect works after retry",
+      "pass": true,
+      "detail": "score=10"
+    },
+    {
+      "name": "scoring works after retry",
+      "pass": true,
+      "detail": "score=30 state=playing"
+    },
+    {
+      "name": "no JS errors in desktop run",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "only local file requests in desktop run",
+      "pass": true,
+      "detail": "1 requests"
+    },
+    {
+      "name": "reload returns to menu",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "best persisted across reload",
+      "pass": true,
+      "detail": "best=50 saved=50"
+    },
+    {
+      "name": "Enter starts game from menu",
+      "pass": true,
+      "detail": "playing"
+    },
+    {
+      "name": "Space toggles phase after keyboard start",
+      "pass": true,
+      "detail": "phase=1"
+    },
+    {
+      "name": "cross-tab stored best is adopted on next collect",
+      "pass": true,
+      "detail": "best=500 score=20"
+    },
+    {
+      "name": "cross-tab run reaches game over",
+      "pass": true,
+      "detail": "gameover"
+    },
+    {
+      "name": "not marked as new record when another tab holds a higher best",
+      "pass": true,
+      "detail": "score=20 best=500"
+    },
+    {
+      "name": "final best shows the merged record",
+      "pass": true,
+      "detail": "500"
+    },
+    {
+      "name": "stored best is not overwritten by the lower score",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Enter on the game over screen restarts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no JS errors in cross-tab run",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "reduced-motion preference detected",
+      "pass": true,
+      "detail": "true"
+    },
+    {
+      "name": "CSS animations suppressed under reduced motion",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "game still playable under reduced motion",
+      "pass": true,
+      "detail": "score=10"
+    },
+    {
+      "name": "reduced mode keeps particle bursts small",
+      "pass": true,
+      "detail": "particles=6"
+    },
+    {
+      "name": "no JS errors under reduced motion",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "1024x600 menu fits without scrolling",
+      "pass": true,
+      "detail": "{\"btnTop\":440,\"btnBottom\":489,\"vh\":600,\"scrollH\":600,\"clientH\":600}"
+    },
+    {
+      "name": "no JS errors at 1024x600",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "mobile menu start button reachable",
+      "pass": true,
+      "detail": "{\"btnBottom\":664,\"vh\":844,\"scrollH\":844,\"clientH\":844}"
+    },
+    {
+      "name": "canvas and overlay height follow visualViewport",
+      "pass": true,
+      "detail": "{\"vvW\":390,\"vvH\":844,\"cw\":390,\"ch\":844,\"appH\":\"844px\"}"
+    },
+    {
+      "name": "tap start enters playing on mobile",
+      "pass": true,
+      "detail": "playing"
+    },
+    {
+      "name": "touch drag steers player right",
+      "pass": true,
+      "detail": "x 195 -> 346 state=playing"
+    },
+    {
+      "name": "phase button tap toggles phase",
+      "pass": true,
+      "detail": "phase 0 -> 1"
+    },
+    {
+      "name": "phase button reflects DOM",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tap on canvas toggles phase",
+      "pass": true,
+      "detail": "phase 1 -> 0 state=playing"
+    },
+    {
+      "name": "no JS errors on mobile run",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "landscape menu can scroll to start button",
+      "pass": true,
+      "detail": "{\"btnTop\":272,\"btnBottom\":315,\"vh\":390,\"scrollH\":390,\"clientH\":390}"
+    },
+    {
+      "name": "landscape start works",
+      "pass": true,
+      "detail": "playing"
+    }
+  ]
+}
